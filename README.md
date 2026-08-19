@@ -1,4 +1,3 @@
-
 # 3E Group Core — Denetim Zinciri Tanığı
 
 Bu depo, 3E ürün ailesinin **denetim kayıtlarının bütünlük zincirini** dışarıya
@@ -124,7 +123,19 @@ print(level[0])
 PY
 ```
 
-### 3. Yayım zamanının okunması
+### 3. İlk satır — başlangıç işareti
+
+⚠ `roots/core/audit.jsonl` dosyasının **ilk satırı** bir mühre karşılık gelmez:
+`from_seq: 0 · to_seq: 0 · row_count: 0` ve kökü boş dizenin özetidir. 19.08.2026'da
+yayın akışı doğrulanırken yazıldı ve tanık deposu silinemediği için yerinde bırakıldı —
+kaydı düzeltmenin dürüst yolu, silmek değil **ne olduğunu yazmaktır**.
+
+Doğrulama açısından zararsızdır: zincir bu satırdan başlar ve sonraki her halka ona
+bağlanır. Yayın işi `previous_chain_hash`'i **tanığın kendi son halkasından** devam
+ettirir, kendi veritabanımızdan değil; dışarıdan doğrulayan taraf yalnız bu dosyayı
+gördüğü için bağlanması gereken halka da budur.
+
+### 4. Yayım zamanının okunması
 
 Mühür kaydında zaman **yoktur**. Bir kökün ne zaman yayımlandığını öğrenmek için deponun
 public etkinlik geçmişine bakılır: ilgili commit'in push'unun GitHub tarafından
