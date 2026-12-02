@@ -1,0 +1,1 @@
+{"chain":"AUDIT_BACKOFFICE","from_seq":1,"to_seq":1,"row_count":1,"root_hash":"45914030c17934512698aea83bbefb76a6c02c133914fea8ac81a97315ddebf0","previous_chain_hash":null,"chain_hash":"d8c63a1ad6ee976eec1c301c87f2181a04368be1c75e42e22af28dc4fe1f631f","leaf_rule":"sha256-canonical-v1"}
